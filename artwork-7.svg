@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ee"/>
+      <stop offset="100%" stop-color="#cfe3dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#g)"/>
+  
+        <g transform="translate(320,220) scale(1.0)" opacity="0.5" fill="none" stroke="#b98f3e" stroke-width="2.4">
+          <path d="M-60,-10 C-30,-40 -10,20 20,-10 C50,-40 60,10 70,-10"/>
+          <path d="M-60,20 C-30,-10 -10,50 20,20 C50,-10 60,40 70,20"/>
+        </g>
+  <text x="320" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="2" fill="#2f6f6c" opacity="0.8">Marble Flow</text>
+</svg>

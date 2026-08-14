@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dff0ec"/>
+      <stop offset="100%" stop-color="#a9d6cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#hg)"/>
+  <g transform="translate(560,340)" opacity="0.9">
+    <rect x="-90" y="-140" width="200" height="260" rx="6" fill="#1f6f6e"/>
+    <rect x="-80" y="-128" width="180" height="236" rx="4" fill="#2f8f8a"/>
+    <g stroke="#d9b876" stroke-width="3" fill="none" opacity="0.85">
+      <path d="M10,-70 L10,-20 M10,-52 L-16,-70 M10,-52 L36,-70 M10,-38 L-24,-58 M10,-38 L44,-58"/>
+    </g>
+  </g>
+  <g transform="translate(280,420)" opacity="0.5" fill="none" stroke="#2f6f6c" stroke-width="2">
+    <ellipse cx="0" cy="0" rx="70" ry="90"/>
+  </g>
+  <text x="450" y="640" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="3" fill="#1f6f6e" opacity="0.7">STUDIO IMAGE</text>
+</svg>

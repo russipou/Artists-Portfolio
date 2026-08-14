@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ede0"/>
+      <stop offset="100%" stop-color="#e0d3ad"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#g)"/>
+  
+        <g transform="translate(320,220) scale(1.0)" stroke="#b98f3e" stroke-width="2.2" fill="none" opacity="0.55">
+          <path d="M0,60 L0,10 M0,20 L-22,0 M0,20 L22,0 M0,32 L-30,10 M0,32 L30,10 M0,44 L-18,26 M0,44 L18,26"/>
+          <circle cx="0" cy="6" r="4" fill="#b98f3e" stroke="none"/>
+          <circle cx="-22" cy="0" r="3" fill="#b98f3e" stroke="none"/>
+          <circle cx="22" cy="0" r="3" fill="#b98f3e" stroke="none"/>
+          <circle cx="-30" cy="10" r="3" fill="#b98f3e" stroke="none"/>
+          <circle cx="30" cy="10" r="3" fill="#b98f3e" stroke="none"/>
+        </g>
+  <text x="320" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="2" fill="#2f6f6c" opacity="0.8">Golden Tree</text>
+</svg>

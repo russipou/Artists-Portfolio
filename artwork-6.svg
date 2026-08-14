@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f1e6"/>
+      <stop offset="100%" stop-color="#e3d9bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#g)"/>
+  
+        <g transform="translate(320,220) scale(1.0)" opacity="0.5" fill="none" stroke="#b98f3e" stroke-width="2">
+          <rect x="-42" y="-52" width="84" height="104"/>
+          <rect x="-32" y="-42" width="64" height="84"/>
+        </g>
+  <text x="320" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="2" fill="#2f6f6c" opacity="0.8">Framed Blessing</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e6f1ee"/>
+      <stop offset="100%" stop-color="#c3ddd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#g)"/>
+  
+        <g transform="translate(320,220) scale(1.0)" opacity="0.5" fill="none" stroke="#b98f3e" stroke-width="2">
+          <ellipse cx="0" cy="0" rx="46" ry="52"/>
+          <ellipse cx="0" cy="0" rx="36" ry="42"/>
+        </g>
+  <text x="320" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="2" fill="#2f6f6c" opacity="0.8">Wreath Verse</text>
+</svg>
